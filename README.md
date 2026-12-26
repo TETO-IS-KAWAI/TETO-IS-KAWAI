@@ -1,6 +1,6 @@
 # TETO-IS-KAWAI
 Korean, 2008  
-SASA (Sejong Academy of Science and Arts), 10th 
+2024 – 2026 SASA (Sejong Academy of Science and Arts), 10th  
 Physics and CS
 
 ## Research
